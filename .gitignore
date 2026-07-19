@@ -1,4 +1,3 @@
-*.koplugin/
 .idea/
 .vscode/
 *.swp
