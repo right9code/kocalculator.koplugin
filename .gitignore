@@ -1,0 +1,6 @@
+*.koplugin/
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
